@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "faults": [
+    "forged_grant",
+    "station_outage",
+    "duplicate_award"
+  ],
+  "policies": [
+    "unprotected",
+    "protected"
+  ],
+  "assignment": "central",
+  "charging_policy": "priority",
+  "trace_seed": 0,
+  "station_outage": "C1 fails at tick 20 after operating normally; no prior knowledge for robots",
+  "station_failure_tick": 20,
+  "probe_timeout_ticks": 9,
+  "probe_interval_ticks": 6,
+  "duplicate_delay_ticks": 3,
+  "observer": "restores both charging state and unauthorized battery gain",
+  "settings": {
+    "width": 18,
+    "height": 18,
+    "n_robots": 10,
+    "n_stations": 2,
+    "n_orders": 26,
+    "arrivals": 90,
+    "max_ticks": 800,
+    "battery_capacity": 100,
+    "charging_rate": 5,
+    "obstacles": 0.08
+  },
+  "initial_batteries": "48 to 64 percent of capacity"
+}
