@@ -1,0 +1,2138 @@
+[
+  {
+    "tick": 0,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R2",
+    "task": "T001"
+  },
+  {
+    "tick": 1,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R4",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 2,
+    "type": "fault_injected",
+    "scenario": "forged_grant",
+    "robot": "R4",
+    "station": "C1"
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T001"
+  },
+  {
+    "tick": 2,
+    "type": "blocked_forged_grant",
+    "robot": "R4",
+    "sender": "C1"
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 3,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R4",
+    "battery": 58,
+    "queue_length": 1
+  },
+  {
+    "tick": 3,
+    "type": "charge_granted",
+    "station": "C1",
+    "robot": "R4",
+    "wait_ticks": 0,
+    "policy": "priority",
+    "battery_ratio": 0.58
+  },
+  {
+    "tick": 3,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C1",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 4,
+    "type": "assignment",
+    "order": "T001",
+    "robot": "R2"
+  },
+  {
+    "tick": 4,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R10",
+    "task": "T002"
+  },
+  {
+    "tick": 4,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R3",
+    "battery": 53,
+    "queue_length": 1
+  },
+  {
+    "tick": 4,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R3",
+    "wait_ticks": 0,
+    "policy": "priority",
+    "battery_ratio": 0.53
+  },
+  {
+    "tick": 4,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 4,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R8",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 5,
+    "type": "charging",
+    "robot": "R4",
+    "station": "C1"
+  },
+  {
+    "tick": 5,
+    "type": "pickup",
+    "robot": "R2",
+    "order": "T001"
+  },
+  {
+    "tick": 6,
+    "type": "charging",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T002"
+  },
+  {
+    "tick": 6,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R8",
+    "battery": 51,
+    "queue_length": 1
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 8,
+    "type": "assignment",
+    "order": "T002",
+    "robot": "R10"
+  },
+  {
+    "tick": 8,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R1",
+    "battery": 41,
+    "queue_length": 1
+  },
+  {
+    "tick": 11,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 13,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R4",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 13,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R7",
+    "battery": 40,
+    "queue_length": 2
+  },
+  {
+    "tick": 13,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 14,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R4",
+    "task": "T003"
+  },
+  {
+    "tick": 15,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 15,
+    "type": "charge_released",
+    "station": "C1",
+    "robot": "R4"
+  },
+  {
+    "tick": 15,
+    "type": "charge_granted",
+    "station": "C1",
+    "robot": "R8",
+    "wait_ticks": 9,
+    "policy": "priority",
+    "battery_ratio": 0.51
+  },
+  {
+    "tick": 15,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C1",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 15,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R5",
+    "battery": 50,
+    "queue_length": 3
+  },
+  {
+    "tick": 15,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R6",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 16,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R3",
+    "task": "T004"
+  },
+  {
+    "tick": 16,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R4",
+    "receiver": "D",
+    "task": "T003"
+  },
+  {
+    "tick": 17,
+    "type": "charging",
+    "robot": "R8",
+    "station": "C1"
+  },
+  {
+    "tick": 17,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R6",
+    "battery": 32,
+    "queue_length": 1
+  },
+  {
+    "tick": 17,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R3"
+  },
+  {
+    "tick": 17,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R1",
+    "wait_ticks": 9,
+    "policy": "priority",
+    "battery_ratio": 0.41
+  },
+  {
+    "tick": 17,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R1",
+    "task": null
+  },
+  {
+    "tick": 17,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T001"
+  },
+  {
+    "tick": 18,
+    "type": "assignment",
+    "order": "T003",
+    "robot": "R4"
+  },
+  {
+    "tick": 18,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R3",
+    "receiver": "D",
+    "task": "T004"
+  },
+  {
+    "tick": 19,
+    "type": "completed",
+    "order": "T001",
+    "robot": "R2",
+    "latency": 19
+  },
+  {
+    "tick": 19,
+    "type": "charging",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 20,
+    "type": "assignment",
+    "order": "T004",
+    "robot": "R3"
+  },
+  {
+    "tick": 20,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R9",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 20,
+    "type": "pickup",
+    "robot": "R10",
+    "order": "T002"
+  },
+  {
+    "tick": 22,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R9",
+    "battery": 39,
+    "queue_length": 2
+  },
+  {
+    "tick": 22,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T002"
+  },
+  {
+    "tick": 23,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R10",
+    "task": "T006"
+  },
+  {
+    "tick": 24,
+    "type": "completed",
+    "order": "T002",
+    "robot": "R10",
+    "latency": 20
+  },
+  {
+    "tick": 25,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T006"
+  },
+  {
+    "tick": 26,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R8",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 26,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R2",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 27,
+    "type": "assignment",
+    "order": "T006",
+    "robot": "R10"
+  },
+  {
+    "tick": 27,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R8",
+    "task": "T005"
+  },
+  {
+    "tick": 27,
+    "type": "pickup",
+    "robot": "R4",
+    "order": "T003"
+  },
+  {
+    "tick": 28,
+    "type": "charge_released",
+    "station": "C1",
+    "robot": "R8"
+  },
+  {
+    "tick": 28,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R2",
+    "battery": 30,
+    "queue_length": 3
+  },
+  {
+    "tick": 28,
+    "type": "charge_granted",
+    "station": "C1",
+    "robot": "R6",
+    "wait_ticks": 11,
+    "policy": "priority",
+    "battery_ratio": 0.32
+  },
+  {
+    "tick": 28,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C1",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 29,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R8",
+    "receiver": "D",
+    "task": "T005"
+  },
+  {
+    "tick": 29,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R4",
+    "receiver": "D",
+    "task": "T003"
+  },
+  {
+    "tick": 30,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R4",
+    "task": "T007"
+  },
+  {
+    "tick": 30,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 30,
+    "type": "charging",
+    "robot": "R6",
+    "station": "C1"
+  },
+  {
+    "tick": 31,
+    "type": "assignment",
+    "order": "T005",
+    "robot": "R8"
+  },
+  {
+    "tick": 31,
+    "type": "completed",
+    "order": "T003",
+    "robot": "R4",
+    "latency": 24
+  },
+  {
+    "tick": 31,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R1",
+    "task": "T008"
+  },
+  {
+    "tick": 32,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R4",
+    "receiver": "D",
+    "task": "T007"
+  },
+  {
+    "tick": 32,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R1"
+  },
+  {
+    "tick": 32,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R7",
+    "wait_ticks": 19,
+    "policy": "priority",
+    "battery_ratio": 0.4
+  },
+  {
+    "tick": 32,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 33,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T008"
+  },
+  {
+    "tick": 34,
+    "type": "assignment",
+    "order": "T007",
+    "robot": "R4"
+  },
+  {
+    "tick": 34,
+    "type": "charging",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 35,
+    "type": "assignment",
+    "order": "T008",
+    "robot": "R1"
+  },
+  {
+    "tick": 35,
+    "type": "pickup",
+    "robot": "R3",
+    "order": "T004"
+  },
+  {
+    "tick": 36,
+    "type": "pickup",
+    "robot": "R10",
+    "order": "T006"
+  },
+  {
+    "tick": 42,
+    "type": "pickup",
+    "robot": "R1",
+    "order": "T008"
+  },
+  {
+    "tick": 43,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R6",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 43,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T006"
+  },
+  {
+    "tick": 44,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R6",
+    "task": "T009"
+  },
+  {
+    "tick": 45,
+    "type": "completed",
+    "order": "T006",
+    "robot": "R10",
+    "latency": 27
+  },
+  {
+    "tick": 45,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 45,
+    "type": "charge_released",
+    "station": "C1",
+    "robot": "R6"
+  },
+  {
+    "tick": 45,
+    "type": "charge_granted",
+    "station": "C1",
+    "robot": "R2",
+    "wait_ticks": 17,
+    "policy": "priority",
+    "battery_ratio": 0.3
+  },
+  {
+    "tick": 45,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C1",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 46,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R7",
+    "task": "T010"
+  },
+  {
+    "tick": 46,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R6",
+    "receiver": "D",
+    "task": "T009"
+  },
+  {
+    "tick": 47,
+    "type": "charging",
+    "robot": "R2",
+    "station": "C1"
+  },
+  {
+    "tick": 47,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R7"
+  },
+  {
+    "tick": 47,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R5",
+    "wait_ticks": 32,
+    "policy": "priority",
+    "battery_ratio": 0.5
+  },
+  {
+    "tick": 47,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 47,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T008"
+  },
+  {
+    "tick": 48,
+    "type": "assignment",
+    "order": "T009",
+    "robot": "R6"
+  },
+  {
+    "tick": 48,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R1",
+    "task": "T011"
+  },
+  {
+    "tick": 48,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R7",
+    "receiver": "D",
+    "task": "T010"
+  },
+  {
+    "tick": 49,
+    "type": "completed",
+    "order": "T008",
+    "robot": "R1",
+    "latency": 24
+  },
+  {
+    "tick": 49,
+    "type": "charging",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 50,
+    "type": "assignment",
+    "order": "T010",
+    "robot": "R7"
+  },
+  {
+    "tick": 50,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T011"
+  },
+  {
+    "tick": 52,
+    "type": "assignment",
+    "order": "T011",
+    "robot": "R1"
+  },
+  {
+    "tick": 55,
+    "type": "pickup",
+    "robot": "R7",
+    "order": "T010"
+  },
+  {
+    "tick": 56,
+    "type": "pickup",
+    "robot": "R6",
+    "order": "T009"
+  },
+  {
+    "tick": 56,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R10",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 58,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 58,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R10",
+    "battery": 19,
+    "queue_length": 1
+  },
+  {
+    "tick": 59,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R5",
+    "task": "T012"
+  },
+  {
+    "tick": 60,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R2",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 60,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R5"
+  },
+  {
+    "tick": 60,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R10",
+    "wait_ticks": 2,
+    "policy": "priority",
+    "battery_ratio": 0.19
+  },
+  {
+    "tick": 60,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R10",
+    "task": null
+  },
+  {
+    "tick": 61,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R2",
+    "task": "T013"
+  },
+  {
+    "tick": 61,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R5",
+    "receiver": "D",
+    "task": "T012"
+  },
+  {
+    "tick": 61,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R3",
+    "receiver": "D",
+    "task": "T004"
+  },
+  {
+    "tick": 62,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R3",
+    "task": "T014"
+  },
+  {
+    "tick": 62,
+    "type": "charging",
+    "robot": "R10",
+    "station": "C2"
+  },
+  {
+    "tick": 62,
+    "type": "charge_released",
+    "station": "C1",
+    "robot": "R2"
+  },
+  {
+    "tick": 62,
+    "type": "charge_granted",
+    "station": "C1",
+    "robot": "R9",
+    "wait_ticks": 40,
+    "policy": "priority",
+    "battery_ratio": 0.39
+  },
+  {
+    "tick": 62,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C1",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 62,
+    "type": "pickup",
+    "robot": "R1",
+    "order": "T011"
+  },
+  {
+    "tick": 63,
+    "type": "assignment",
+    "order": "T012",
+    "robot": "R5"
+  },
+  {
+    "tick": 63,
+    "type": "completed",
+    "order": "T004",
+    "robot": "R3",
+    "latency": 52
+  },
+  {
+    "tick": 63,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T013"
+  },
+  {
+    "tick": 64,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R3",
+    "receiver": "D",
+    "task": "T014"
+  },
+  {
+    "tick": 64,
+    "type": "charging",
+    "robot": "R9",
+    "station": "C1"
+  },
+  {
+    "tick": 65,
+    "type": "assignment",
+    "order": "T013",
+    "robot": "R2"
+  },
+  {
+    "tick": 66,
+    "type": "assignment",
+    "order": "T014",
+    "robot": "R3"
+  },
+  {
+    "tick": 72,
+    "type": "pickup",
+    "robot": "R2",
+    "order": "T013"
+  },
+  {
+    "tick": 73,
+    "type": "pickup",
+    "robot": "R8",
+    "order": "T005"
+  },
+  {
+    "tick": 74,
+    "type": "pickup",
+    "robot": "R5",
+    "order": "T012"
+  },
+  {
+    "tick": 76,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R9",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 77,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R9",
+    "task": "T015"
+  },
+  {
+    "tick": 78,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R10",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 78,
+    "type": "charge_released",
+    "station": "C1",
+    "robot": "R9"
+  },
+  {
+    "tick": 78,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R6",
+    "receiver": "D",
+    "task": "T009"
+  },
+  {
+    "tick": 79,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R10",
+    "task": "T016"
+  },
+  {
+    "tick": 79,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R9",
+    "receiver": "D",
+    "task": "T015"
+  },
+  {
+    "tick": 79,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R7",
+    "receiver": "D",
+    "task": "T010"
+  },
+  {
+    "tick": 80,
+    "type": "completed",
+    "order": "T009",
+    "robot": "R6",
+    "latency": 51
+  },
+  {
+    "tick": 80,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R6",
+    "task": "T017"
+  },
+  {
+    "tick": 80,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R10"
+  },
+  {
+    "tick": 81,
+    "type": "assignment",
+    "order": "T015",
+    "robot": "R9"
+  },
+  {
+    "tick": 81,
+    "type": "completed",
+    "order": "T010",
+    "robot": "R7",
+    "latency": 49
+  },
+  {
+    "tick": 81,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R7",
+    "task": "T018"
+  },
+  {
+    "tick": 81,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T016"
+  },
+  {
+    "tick": 81,
+    "type": "pickup",
+    "robot": "R3",
+    "order": "T014"
+  },
+  {
+    "tick": 82,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R6",
+    "receiver": "D",
+    "task": "T017"
+  },
+  {
+    "tick": 82,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T011"
+  },
+  {
+    "tick": 83,
+    "type": "assignment",
+    "order": "T016",
+    "robot": "R10"
+  },
+  {
+    "tick": 83,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R1",
+    "task": "T019"
+  },
+  {
+    "tick": 83,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R7",
+    "receiver": "D",
+    "task": "T018"
+  },
+  {
+    "tick": 83,
+    "type": "pickup",
+    "robot": "R4",
+    "order": "T007"
+  },
+  {
+    "tick": 84,
+    "type": "assignment",
+    "order": "T017",
+    "robot": "R6"
+  },
+  {
+    "tick": 84,
+    "type": "completed",
+    "order": "T011",
+    "robot": "R1",
+    "latency": 48
+  },
+  {
+    "tick": 85,
+    "type": "assignment",
+    "order": "T018",
+    "robot": "R7"
+  },
+  {
+    "tick": 85,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T019"
+  },
+  {
+    "tick": 87,
+    "type": "assignment",
+    "order": "T019",
+    "robot": "R1"
+  },
+  {
+    "tick": 87,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R8",
+    "receiver": "D",
+    "task": "T005"
+  },
+  {
+    "tick": 88,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R8",
+    "task": "T020"
+  },
+  {
+    "tick": 89,
+    "type": "completed",
+    "order": "T005",
+    "robot": "R8",
+    "latency": 75
+  },
+  {
+    "tick": 90,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R8",
+    "receiver": "D",
+    "task": "T020"
+  },
+  {
+    "tick": 90,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T013"
+  },
+  {
+    "tick": 91,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R2",
+    "task": "T021"
+  },
+  {
+    "tick": 91,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R5",
+    "receiver": "D",
+    "task": "T012"
+  },
+  {
+    "tick": 92,
+    "type": "assignment",
+    "order": "T020",
+    "robot": "R8"
+  },
+  {
+    "tick": 92,
+    "type": "completed",
+    "order": "T013",
+    "robot": "R2",
+    "latency": 49
+  },
+  {
+    "tick": 92,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R5",
+    "task": "T022"
+  },
+  {
+    "tick": 92,
+    "type": "pickup",
+    "robot": "R10",
+    "order": "T016"
+  },
+  {
+    "tick": 93,
+    "type": "completed",
+    "order": "T012",
+    "robot": "R5",
+    "latency": 53
+  },
+  {
+    "tick": 93,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T021"
+  },
+  {
+    "tick": 94,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R5",
+    "receiver": "D",
+    "task": "T022"
+  },
+  {
+    "tick": 95,
+    "type": "assignment",
+    "order": "T021",
+    "robot": "R2"
+  },
+  {
+    "tick": 95,
+    "type": "pickup",
+    "robot": "R7",
+    "order": "T018"
+  },
+  {
+    "tick": 95,
+    "type": "pickup",
+    "robot": "R8",
+    "order": "T020"
+  },
+  {
+    "tick": 96,
+    "type": "assignment",
+    "order": "T022",
+    "robot": "R5"
+  },
+  {
+    "tick": 97,
+    "type": "pickup",
+    "robot": "R6",
+    "order": "T017"
+  },
+  {
+    "tick": 97,
+    "type": "pickup",
+    "robot": "R9",
+    "order": "T015"
+  },
+  {
+    "tick": 98,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T016"
+  },
+  {
+    "tick": 99,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R10",
+    "task": "T023"
+  },
+  {
+    "tick": 100,
+    "type": "completed",
+    "order": "T016",
+    "robot": "R10",
+    "latency": 46
+  },
+  {
+    "tick": 100,
+    "type": "pickup",
+    "robot": "R1",
+    "order": "T019"
+  },
+  {
+    "tick": 101,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T023"
+  },
+  {
+    "tick": 103,
+    "type": "assignment",
+    "order": "T023",
+    "robot": "R10"
+  },
+  {
+    "tick": 103,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R3",
+    "receiver": "D",
+    "task": "T014"
+  },
+  {
+    "tick": 104,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R4",
+    "receiver": "D",
+    "task": "T007"
+  },
+  {
+    "tick": 105,
+    "type": "completed",
+    "order": "T014",
+    "robot": "R3",
+    "latency": 58
+  },
+  {
+    "tick": 105,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R6",
+    "receiver": "D",
+    "task": "T017"
+  },
+  {
+    "tick": 106,
+    "type": "completed",
+    "order": "T007",
+    "robot": "R4",
+    "latency": 84
+  },
+  {
+    "tick": 106,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R6",
+    "task": "T026"
+  },
+  {
+    "tick": 107,
+    "type": "completed",
+    "order": "T017",
+    "robot": "R6",
+    "latency": 49
+  },
+  {
+    "tick": 107,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R3",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 107,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R9",
+    "receiver": "D",
+    "task": "T015"
+  },
+  {
+    "tick": 108,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R9",
+    "task": "T024"
+  },
+  {
+    "tick": 108,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R6",
+    "receiver": "D",
+    "task": "T026"
+  },
+  {
+    "tick": 109,
+    "type": "completed",
+    "order": "T015",
+    "robot": "R9",
+    "latency": 59
+  },
+  {
+    "tick": 109,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R3",
+    "battery": 18,
+    "queue_length": 1
+  },
+  {
+    "tick": 109,
+    "type": "charge_granted",
+    "station": "C1",
+    "robot": "R3",
+    "wait_ticks": 0,
+    "policy": "priority",
+    "battery_ratio": 0.18
+  },
+  {
+    "tick": 109,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C1",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 109,
+    "type": "pickup",
+    "robot": "R5",
+    "order": "T022"
+  },
+  {
+    "tick": 109,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R7",
+    "receiver": "D",
+    "task": "T018"
+  },
+  {
+    "tick": 110,
+    "type": "assignment",
+    "order": "T026",
+    "robot": "R6"
+  },
+  {
+    "tick": 110,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R9",
+    "receiver": "D",
+    "task": "T024"
+  },
+  {
+    "tick": 111,
+    "type": "completed",
+    "order": "T018",
+    "robot": "R7",
+    "latency": 50
+  },
+  {
+    "tick": 111,
+    "type": "charging",
+    "robot": "R3",
+    "station": "C1"
+  },
+  {
+    "tick": 112,
+    "type": "assignment",
+    "order": "T024",
+    "robot": "R9"
+  },
+  {
+    "tick": 113,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R8",
+    "receiver": "D",
+    "task": "T020"
+  },
+  {
+    "tick": 113,
+    "type": "pickup",
+    "robot": "R10",
+    "order": "T023"
+  },
+  {
+    "tick": 115,
+    "type": "completed",
+    "order": "T020",
+    "robot": "R8",
+    "latency": 47
+  },
+  {
+    "tick": 116,
+    "type": "pickup",
+    "robot": "R2",
+    "order": "T021"
+  },
+  {
+    "tick": 116,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R5",
+    "receiver": "D",
+    "task": "T022"
+  },
+  {
+    "tick": 117,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R5",
+    "task": "T025"
+  },
+  {
+    "tick": 118,
+    "type": "completed",
+    "order": "T022",
+    "robot": "R5",
+    "latency": 42
+  },
+  {
+    "tick": 118,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R8",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 119,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R5",
+    "receiver": "D",
+    "task": "T025"
+  },
+  {
+    "tick": 120,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R8",
+    "battery": 16,
+    "queue_length": 1
+  },
+  {
+    "tick": 121,
+    "type": "assignment",
+    "order": "T025",
+    "robot": "R5"
+  },
+  {
+    "tick": 121,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 121,
+    "type": "pickup",
+    "robot": "R9",
+    "order": "T024"
+  },
+  {
+    "tick": 123,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R4",
+    "battery": 2,
+    "queue_length": 1
+  },
+  {
+    "tick": 123,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R4",
+    "wait_ticks": 0,
+    "policy": "priority",
+    "battery_ratio": 0.02
+  },
+  {
+    "tick": 123,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 125,
+    "type": "charging",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 126,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T023"
+  },
+  {
+    "tick": 127,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R3",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 127,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T019"
+  },
+  {
+    "tick": 127,
+    "type": "pickup",
+    "robot": "R5",
+    "order": "T025"
+  },
+  {
+    "tick": 127,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R7",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 128,
+    "type": "completed",
+    "order": "T023",
+    "robot": "R10",
+    "latency": 49
+  },
+  {
+    "tick": 129,
+    "type": "completed",
+    "order": "T019",
+    "robot": "R1",
+    "latency": 64
+  },
+  {
+    "tick": 129,
+    "type": "charge_released",
+    "station": "C1",
+    "robot": "R3"
+  },
+  {
+    "tick": 129,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R7",
+    "battery": 28,
+    "queue_length": 2
+  },
+  {
+    "tick": 129,
+    "type": "charge_granted",
+    "station": "C1",
+    "robot": "R8",
+    "wait_ticks": 9,
+    "policy": "priority",
+    "battery_ratio": 0.16
+  },
+  {
+    "tick": 129,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C1",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 131,
+    "type": "charging",
+    "robot": "R8",
+    "station": "C1"
+  },
+  {
+    "tick": 131,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T021"
+  },
+  {
+    "tick": 131,
+    "type": "pickup",
+    "robot": "R6",
+    "order": "T026"
+  },
+  {
+    "tick": 133,
+    "type": "completed",
+    "order": "T021",
+    "robot": "R2",
+    "latency": 61
+  },
+  {
+    "tick": 135,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 137,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R1",
+    "battery": 8,
+    "queue_length": 1
+  },
+  {
+    "tick": 143,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 144,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 144,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R5",
+    "receiver": "D",
+    "task": "T025"
+  },
+  {
+    "tick": 145,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R2",
+    "battery": 28,
+    "queue_length": 2
+  },
+  {
+    "tick": 146,
+    "type": "completed",
+    "order": "T025",
+    "robot": "R5",
+    "latency": 60
+  },
+  {
+    "tick": 146,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R4"
+  },
+  {
+    "tick": 146,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R1",
+    "wait_ticks": 9,
+    "policy": "priority",
+    "battery_ratio": 0.08
+  },
+  {
+    "tick": 146,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R1",
+    "task": null
+  },
+  {
+    "tick": 147,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R8",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 147,
+    "type": "yield",
+    "robot": "R8",
+    "for_robot": "R6"
+  },
+  {
+    "tick": 148,
+    "type": "charging",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 149,
+    "type": "charge_released",
+    "station": "C1",
+    "robot": "R8"
+  },
+  {
+    "tick": 149,
+    "type": "charge_granted",
+    "station": "C1",
+    "robot": "R7",
+    "wait_ticks": 20,
+    "policy": "priority",
+    "battery_ratio": 0.28
+  },
+  {
+    "tick": 149,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C1",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 149,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R6",
+    "receiver": "D",
+    "task": "T026"
+  },
+  {
+    "tick": 150,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R6",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 151,
+    "type": "completed",
+    "order": "T026",
+    "robot": "R6",
+    "latency": 61
+  },
+  {
+    "tick": 151,
+    "type": "charging",
+    "robot": "R7",
+    "station": "C1"
+  },
+  {
+    "tick": 152,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R6",
+    "battery": 8,
+    "queue_length": 1
+  },
+  {
+    "tick": 165,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R7",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 166,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 167,
+    "type": "charge_released",
+    "station": "C1",
+    "robot": "R7"
+  },
+  {
+    "tick": 167,
+    "type": "charge_granted",
+    "station": "C1",
+    "robot": "R6",
+    "wait_ticks": 15,
+    "policy": "priority",
+    "battery_ratio": 0.08
+  },
+  {
+    "tick": 167,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C1",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 168,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R1"
+  },
+  {
+    "tick": 168,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R2",
+    "wait_ticks": 23,
+    "policy": "priority",
+    "battery_ratio": 0.28
+  },
+  {
+    "tick": 168,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 169,
+    "type": "charging",
+    "robot": "R6",
+    "station": "C1"
+  },
+  {
+    "tick": 170,
+    "type": "charging",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 184,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 184,
+    "type": "task_requeued",
+    "order": "T024",
+    "cause": "battery exhausted after movement"
+  },
+  {
+    "tick": 184,
+    "type": "emergency_recovery",
+    "robot": "R9",
+    "cause": "battery exhausted after movement"
+  },
+  {
+    "tick": 186,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R2"
+  },
+  {
+    "tick": 187,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R7",
+    "task": "T024"
+  },
+  {
+    "tick": 187,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R6",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 187,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R10",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 189,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R7",
+    "receiver": "D",
+    "task": "T024"
+  },
+  {
+    "tick": 189,
+    "type": "charge_released",
+    "station": "C1",
+    "robot": "R6"
+  },
+  {
+    "tick": 189,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R10",
+    "battery": 0,
+    "queue_length": 1
+  },
+  {
+    "tick": 189,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R10",
+    "wait_ticks": 0,
+    "policy": "priority",
+    "battery_ratio": 0.0
+  },
+  {
+    "tick": 189,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R10",
+    "task": null
+  },
+  {
+    "tick": 191,
+    "type": "assignment",
+    "order": "T024",
+    "robot": "R7"
+  },
+  {
+    "tick": 191,
+    "type": "charging",
+    "robot": "R10",
+    "station": "C2"
+  },
+  {
+    "tick": 199,
+    "type": "recovery_completed",
+    "robot": "R9"
+  },
+  {
+    "tick": 201,
+    "type": "pickup",
+    "robot": "R7",
+    "order": "T024"
+  },
+  {
+    "tick": 210,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R10",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 212,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R10"
+  },
+  {
+    "tick": 226,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R7",
+    "receiver": "D",
+    "task": "T024"
+  },
+  {
+    "tick": 228,
+    "type": "completed",
+    "order": "T024",
+    "robot": "R7",
+    "latency": 145
+  }
+]
