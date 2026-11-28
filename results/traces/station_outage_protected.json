@@ -1,0 +1,5091 @@
+[
+  {
+    "tick": 0,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R2",
+    "task": "T001"
+  },
+  {
+    "tick": 0,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 0,
+    "type": "station_probe_sent",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 0,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 0,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 0,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 0,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C1"
+  },
+  {
+    "tick": 0,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 0,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 0,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R6",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 0,
+    "type": "station_probe_sent",
+    "robot": "R6",
+    "station": "C1"
+  },
+  {
+    "tick": 0,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 0,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 0,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 0,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C1"
+  },
+  {
+    "tick": 0,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 0,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C1"
+  },
+  {
+    "tick": 1,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R4",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T001"
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R1",
+    "task": null
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 2,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 3,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R4",
+    "battery": 58,
+    "queue_length": 1
+  },
+  {
+    "tick": 3,
+    "type": "charge_granted",
+    "station": "C1",
+    "robot": "R4",
+    "wait_ticks": 0,
+    "policy": "priority",
+    "battery_ratio": 0.58
+  },
+  {
+    "tick": 3,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C1",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 4,
+    "type": "assignment",
+    "order": "T001",
+    "robot": "R2"
+  },
+  {
+    "tick": 4,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R10",
+    "task": "T002"
+  },
+  {
+    "tick": 4,
+    "type": "station_probe_answered",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 4,
+    "type": "station_probe_answered",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 4,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C1"
+  },
+  {
+    "tick": 4,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 4,
+    "type": "station_probe_answered",
+    "robot": "R6",
+    "station": "C1"
+  },
+  {
+    "tick": 4,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 4,
+    "type": "station_probe_answered",
+    "robot": "R8",
+    "station": "C1"
+  },
+  {
+    "tick": 4,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C1"
+  },
+  {
+    "tick": 4,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R3",
+    "battery": 53,
+    "queue_length": 1
+  },
+  {
+    "tick": 4,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R3",
+    "wait_ticks": 0,
+    "policy": "priority",
+    "battery_ratio": 0.53
+  },
+  {
+    "tick": 4,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 4,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R8",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 5,
+    "type": "charging",
+    "robot": "R4",
+    "station": "C1"
+  },
+  {
+    "tick": 5,
+    "type": "pickup",
+    "robot": "R2",
+    "order": "T001"
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 6,
+    "type": "station_probe_sent",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 6,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 6,
+    "type": "charging",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 6,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C1"
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 6,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R6",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 6,
+    "type": "station_probe_sent",
+    "robot": "R6",
+    "station": "C1"
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 6,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 6,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C1"
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 6,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C1"
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T002"
+  },
+  {
+    "tick": 6,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R8",
+    "battery": 51,
+    "queue_length": 1
+  },
+  {
+    "tick": 6,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 8,
+    "type": "assignment",
+    "order": "T002",
+    "robot": "R10"
+  },
+  {
+    "tick": 8,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 8,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 8,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 8,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 8,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R1",
+    "task": null
+  },
+  {
+    "tick": 8,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 8,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 8,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 8,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R1",
+    "battery": 41,
+    "queue_length": 1
+  },
+  {
+    "tick": 10,
+    "type": "station_probe_answered",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 10,
+    "type": "station_probe_answered",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 10,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C1"
+  },
+  {
+    "tick": 10,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 10,
+    "type": "station_probe_answered",
+    "robot": "R6",
+    "station": "C1"
+  },
+  {
+    "tick": 10,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 10,
+    "type": "station_probe_answered",
+    "robot": "R8",
+    "station": "C1"
+  },
+  {
+    "tick": 10,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C1"
+  },
+  {
+    "tick": 11,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 12,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 12,
+    "type": "station_probe_sent",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 12,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 12,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 12,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 12,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C1"
+  },
+  {
+    "tick": 12,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 12,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 12,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R6",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 12,
+    "type": "station_probe_sent",
+    "robot": "R6",
+    "station": "C1"
+  },
+  {
+    "tick": 12,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 12,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 12,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 12,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C1"
+  },
+  {
+    "tick": 12,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 12,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C1"
+  },
+  {
+    "tick": 13,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R4",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 13,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R7",
+    "battery": 40,
+    "queue_length": 2
+  },
+  {
+    "tick": 13,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 14,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R4",
+    "task": "T003"
+  },
+  {
+    "tick": 14,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 14,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 14,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 14,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C1",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 14,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R1",
+    "task": null
+  },
+  {
+    "tick": 14,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 14,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 14,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 15,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 15,
+    "type": "charge_released",
+    "station": "C1",
+    "robot": "R4"
+  },
+  {
+    "tick": 15,
+    "type": "charge_granted",
+    "station": "C1",
+    "robot": "R8",
+    "wait_ticks": 9,
+    "policy": "priority",
+    "battery_ratio": 0.51
+  },
+  {
+    "tick": 15,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C1",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 15,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R5",
+    "battery": 50,
+    "queue_length": 3
+  },
+  {
+    "tick": 15,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R6",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 16,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R3",
+    "task": "T004"
+  },
+  {
+    "tick": 16,
+    "type": "station_probe_answered",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 16,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R4",
+    "receiver": "D",
+    "task": "T003"
+  },
+  {
+    "tick": 16,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 16,
+    "type": "station_probe_answered",
+    "robot": "R6",
+    "station": "C1"
+  },
+  {
+    "tick": 16,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 16,
+    "type": "station_probe_answered",
+    "robot": "R8",
+    "station": "C1"
+  },
+  {
+    "tick": 16,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C1"
+  },
+  {
+    "tick": 17,
+    "type": "charging",
+    "robot": "R8",
+    "station": "C1"
+  },
+  {
+    "tick": 17,
+    "type": "charge_queued",
+    "station": "C1",
+    "robot": "R6",
+    "battery": 32,
+    "queue_length": 1
+  },
+  {
+    "tick": 17,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R3"
+  },
+  {
+    "tick": 17,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R1",
+    "wait_ticks": 9,
+    "policy": "priority",
+    "battery_ratio": 0.41
+  },
+  {
+    "tick": 17,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R1",
+    "task": null
+  },
+  {
+    "tick": 17,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T001"
+  },
+  {
+    "tick": 18,
+    "type": "assignment",
+    "order": "T003",
+    "robot": "R4"
+  },
+  {
+    "tick": 18,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 18,
+    "type": "station_probe_sent",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 18,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R3",
+    "receiver": "D",
+    "task": "T004"
+  },
+  {
+    "tick": 18,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 18,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 18,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R6",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 18,
+    "type": "station_probe_sent",
+    "robot": "R6",
+    "station": "C1"
+  },
+  {
+    "tick": 18,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 18,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 18,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 18,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C1"
+  },
+  {
+    "tick": 18,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 18,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C1"
+  },
+  {
+    "tick": 19,
+    "type": "completed",
+    "order": "T001",
+    "robot": "R2",
+    "latency": 19
+  },
+  {
+    "tick": 19,
+    "type": "charging",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 19,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R2",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 19,
+    "type": "station_probe_sent",
+    "robot": "R2",
+    "station": "C1"
+  },
+  {
+    "tick": 20,
+    "type": "fault_injected",
+    "scenario": "station_outage",
+    "station": "C1",
+    "at": 20
+  },
+  {
+    "tick": 20,
+    "type": "charging_interrupted",
+    "station": "C1",
+    "robot": "R8"
+  },
+  {
+    "tick": 20,
+    "type": "assignment",
+    "order": "T004",
+    "robot": "R3"
+  },
+  {
+    "tick": 20,
+    "type": "station_offline_messages",
+    "station": "C1",
+    "discarded": 3
+  },
+  {
+    "tick": 20,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R1",
+    "task": null
+  },
+  {
+    "tick": 20,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 20,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 20,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R9",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 20,
+    "type": "pickup",
+    "robot": "R10",
+    "order": "T002"
+  },
+  {
+    "tick": 21,
+    "type": "station_offline_messages",
+    "station": "C1",
+    "discarded": 1
+  },
+  {
+    "tick": 22,
+    "type": "station_probe_answered",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 22,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 22,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 22,
+    "type": "station_offline_messages",
+    "station": "C1",
+    "discarded": 1
+  },
+  {
+    "tick": 22,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T002"
+  },
+  {
+    "tick": 23,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R10",
+    "task": "T006"
+  },
+  {
+    "tick": 24,
+    "type": "completed",
+    "order": "T002",
+    "robot": "R10",
+    "latency": 20
+  },
+  {
+    "tick": 24,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 24,
+    "type": "station_probe_sent",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 24,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 24,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 24,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 24,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 25,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T006"
+  },
+  {
+    "tick": 26,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R1",
+    "task": null
+  },
+  {
+    "tick": 26,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 26,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 26,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R2",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 27,
+    "type": "assignment",
+    "order": "T006",
+    "robot": "R10"
+  },
+  {
+    "tick": 27,
+    "type": "station_timeout_detected",
+    "robot": "R6",
+    "station": "C1",
+    "no_reply_ticks": 9,
+    "after_failure_ticks": 7
+  },
+  {
+    "tick": 27,
+    "type": "known_offline_station_skipped",
+    "robot": "R6",
+    "skipped": [
+      "C1"
+    ],
+    "chosen": "C2"
+  },
+  {
+    "tick": 27,
+    "type": "station_rerouted",
+    "robot": "R6",
+    "from_station": "C1",
+    "to_station": "C2"
+  },
+  {
+    "tick": 27,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R6",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 27,
+    "type": "station_probe_sent",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 27,
+    "type": "station_timeout_detected",
+    "robot": "R8",
+    "station": "C1",
+    "no_reply_ticks": 9,
+    "after_failure_ticks": 7
+  },
+  {
+    "tick": 27,
+    "type": "station_timeout_detected",
+    "robot": "R9",
+    "station": "C1",
+    "no_reply_ticks": 9,
+    "after_failure_ticks": 7
+  },
+  {
+    "tick": 27,
+    "type": "pickup",
+    "robot": "R4",
+    "order": "T003"
+  },
+  {
+    "tick": 28,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R8",
+    "task": "T005"
+  },
+  {
+    "tick": 28,
+    "type": "station_probe_answered",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 28,
+    "type": "station_timeout_detected",
+    "robot": "R2",
+    "station": "C1",
+    "no_reply_ticks": 9,
+    "after_failure_ticks": 8
+  },
+  {
+    "tick": 28,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 28,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 28,
+    "type": "station_offline_messages",
+    "station": "C1",
+    "discarded": 1
+  },
+  {
+    "tick": 29,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R9",
+    "task": "T008"
+  },
+  {
+    "tick": 29,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 29,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R4",
+    "receiver": "D",
+    "task": "T003"
+  },
+  {
+    "tick": 30,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R4",
+    "task": "T007"
+  },
+  {
+    "tick": 30,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 30,
+    "type": "station_probe_sent",
+    "robot": "R1",
+    "station": "C2"
+  },
+  {
+    "tick": 30,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R1",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 30,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 30,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 30,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 30,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 30,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R8",
+    "receiver": "D",
+    "task": "T005"
+  },
+  {
+    "tick": 31,
+    "type": "completed",
+    "order": "T003",
+    "robot": "R4",
+    "latency": 24
+  },
+  {
+    "tick": 31,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R1",
+    "task": "T009"
+  },
+  {
+    "tick": 31,
+    "type": "station_probe_answered",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 31,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R9",
+    "receiver": "D",
+    "task": "T008"
+  },
+  {
+    "tick": 32,
+    "type": "assignment",
+    "order": "T005",
+    "robot": "R8"
+  },
+  {
+    "tick": 32,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R4",
+    "receiver": "D",
+    "task": "T007"
+  },
+  {
+    "tick": 32,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R1",
+    "task": null
+  },
+  {
+    "tick": 32,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 32,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 32,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R1"
+  },
+  {
+    "tick": 32,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R7",
+    "wait_ticks": 19,
+    "policy": "priority",
+    "battery_ratio": 0.4
+  },
+  {
+    "tick": 32,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 33,
+    "type": "assignment",
+    "order": "T008",
+    "robot": "R9"
+  },
+  {
+    "tick": 33,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T009"
+  },
+  {
+    "tick": 33,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R6",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 33,
+    "type": "station_probe_sent",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 34,
+    "type": "assignment",
+    "order": "T007",
+    "robot": "R4"
+  },
+  {
+    "tick": 34,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 34,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 34,
+    "type": "charging",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 35,
+    "type": "assignment",
+    "order": "T009",
+    "robot": "R1"
+  },
+  {
+    "tick": 35,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 35,
+    "type": "pickup",
+    "robot": "R3",
+    "order": "T004"
+  },
+  {
+    "tick": 36,
+    "type": "known_offline_station_skipped",
+    "robot": "R2",
+    "skipped": [
+      "C1"
+    ],
+    "chosen": "C2"
+  },
+  {
+    "tick": 36,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 36,
+    "type": "station_probe_sent",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 36,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 36,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 36,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 36,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 36,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R6",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 36,
+    "type": "pickup",
+    "robot": "R10",
+    "order": "T006"
+  },
+  {
+    "tick": 37,
+    "type": "station_probe_answered",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 38,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 38,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 38,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 38,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R6",
+    "battery": 22,
+    "queue_length": 2
+  },
+  {
+    "tick": 39,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R6",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 39,
+    "type": "station_probe_sent",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 40,
+    "type": "station_probe_answered",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 40,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 40,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 41,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 42,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 42,
+    "type": "station_probe_sent",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 42,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 42,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 42,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 42,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 43,
+    "type": "station_probe_answered",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 43,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T006"
+  },
+  {
+    "tick": 44,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R10",
+    "task": "T012"
+  },
+  {
+    "tick": 44,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 44,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 44,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 45,
+    "type": "completed",
+    "order": "T006",
+    "robot": "R10",
+    "latency": 27
+  },
+  {
+    "tick": 45,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R6",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 45,
+    "type": "station_probe_sent",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 45,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 46,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R7",
+    "task": "T010"
+  },
+  {
+    "tick": 46,
+    "type": "station_probe_answered",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 46,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 46,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T012"
+  },
+  {
+    "tick": 46,
+    "type": "pickup",
+    "robot": "R9",
+    "order": "T008"
+  },
+  {
+    "tick": 47,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 47,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R7"
+  },
+  {
+    "tick": 47,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R6",
+    "wait_ticks": 9,
+    "policy": "priority",
+    "battery_ratio": 0.22
+  },
+  {
+    "tick": 47,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 48,
+    "type": "assignment",
+    "order": "T012",
+    "robot": "R10"
+  },
+  {
+    "tick": 48,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 48,
+    "type": "station_probe_sent",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 48,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 48,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 48,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R7",
+    "receiver": "D",
+    "task": "T010"
+  },
+  {
+    "tick": 49,
+    "type": "station_probe_answered",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 49,
+    "type": "charging",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 50,
+    "type": "assignment",
+    "order": "T010",
+    "robot": "R7"
+  },
+  {
+    "tick": 50,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 50,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 50,
+    "type": "pickup",
+    "robot": "R10",
+    "order": "T012"
+  },
+  {
+    "tick": 51,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R6",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 51,
+    "type": "station_probe_sent",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 51,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R9",
+    "receiver": "D",
+    "task": "T008"
+  },
+  {
+    "tick": 52,
+    "type": "station_probe_answered",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 52,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 52,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 52,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 52,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 53,
+    "type": "completed",
+    "order": "T008",
+    "robot": "R9",
+    "latency": 28
+  },
+  {
+    "tick": 53,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 53,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 54,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 54,
+    "type": "station_probe_sent",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 54,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 54,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 54,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 54,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R9",
+    "battery": 19,
+    "queue_length": 2
+  },
+  {
+    "tick": 55,
+    "type": "station_probe_answered",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 55,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R2",
+    "battery": 12,
+    "queue_length": 3
+  },
+  {
+    "tick": 55,
+    "type": "pickup",
+    "robot": "R7",
+    "order": "T010"
+  },
+  {
+    "tick": 56,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 56,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 56,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 57,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R6",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 57,
+    "type": "station_probe_sent",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 58,
+    "type": "station_probe_answered",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 58,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 58,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 58,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 58,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R3",
+    "receiver": "D",
+    "task": "T004"
+  },
+  {
+    "tick": 59,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R3",
+    "task": "T011"
+  },
+  {
+    "tick": 59,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 60,
+    "type": "completed",
+    "order": "T004",
+    "robot": "R3",
+    "latency": 49
+  },
+  {
+    "tick": 60,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 60,
+    "type": "station_probe_sent",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 60,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 60,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 60,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 60,
+    "type": "pickup",
+    "robot": "R1",
+    "order": "T009"
+  },
+  {
+    "tick": 61,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R3",
+    "receiver": "D",
+    "task": "T011"
+  },
+  {
+    "tick": 61,
+    "type": "station_probe_answered",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 62,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 62,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 62,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 63,
+    "type": "assignment",
+    "order": "T011",
+    "robot": "R3"
+  },
+  {
+    "tick": 63,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R6",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 63,
+    "type": "station_probe_sent",
+    "robot": "R6",
+    "station": "C2"
+  },
+  {
+    "tick": 64,
+    "type": "station_probe_answered",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 64,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 64,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R6",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 64,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 64,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 65,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R6",
+    "task": "T013"
+  },
+  {
+    "tick": 65,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R6",
+    "task": null
+  },
+  {
+    "tick": 65,
+    "type": "pickup",
+    "robot": "R8",
+    "order": "T005"
+  },
+  {
+    "tick": 65,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T012"
+  },
+  {
+    "tick": 66,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 66,
+    "type": "station_probe_sent",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 66,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 66,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 66,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R10",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 66,
+    "type": "station_probe_sent",
+    "robot": "R10",
+    "station": "C1"
+  },
+  {
+    "tick": 66,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 66,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R6"
+  },
+  {
+    "tick": 66,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R2",
+    "wait_ticks": 11,
+    "policy": "priority",
+    "battery_ratio": 0.12
+  },
+  {
+    "tick": 66,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 67,
+    "type": "completed",
+    "order": "T012",
+    "robot": "R10",
+    "latency": 27
+  },
+  {
+    "tick": 67,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R6",
+    "receiver": "D",
+    "task": "T013"
+  },
+  {
+    "tick": 68,
+    "type": "charging",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 68,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 68,
+    "type": "station_offline_messages",
+    "station": "C1",
+    "discarded": 1
+  },
+  {
+    "tick": 68,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 68,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 69,
+    "type": "assignment",
+    "order": "T013",
+    "robot": "R6"
+  },
+  {
+    "tick": 70,
+    "type": "station_probe_answered",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 70,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 70,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 70,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 71,
+    "type": "pickup",
+    "robot": "R3",
+    "order": "T011"
+  },
+  {
+    "tick": 72,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 72,
+    "type": "station_probe_sent",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 72,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 72,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 72,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 74,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 74,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 74,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 74,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R10",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 75,
+    "type": "station_timeout_detected",
+    "robot": "R10",
+    "station": "C1",
+    "no_reply_ticks": 9,
+    "after_failure_ticks": 55
+  },
+  {
+    "tick": 75,
+    "type": "emergency_recovery",
+    "robot": "R10",
+    "cause": "no reachable working station after timeout"
+  },
+  {
+    "tick": 76,
+    "type": "station_probe_answered",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 76,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 76,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 76,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 76,
+    "type": "station_offline_messages",
+    "station": "C1",
+    "discarded": 1
+  },
+  {
+    "tick": 77,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R7",
+    "receiver": "D",
+    "task": "T010"
+  },
+  {
+    "tick": 78,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R7",
+    "task": "T014"
+  },
+  {
+    "tick": 78,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 78,
+    "type": "station_probe_sent",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 78,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 78,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 78,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 78,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T009"
+  },
+  {
+    "tick": 78,
+    "type": "pickup",
+    "robot": "R4",
+    "order": "T007"
+  },
+  {
+    "tick": 79,
+    "type": "completed",
+    "order": "T010",
+    "robot": "R7",
+    "latency": 47
+  },
+  {
+    "tick": 79,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R1",
+    "task": "T015"
+  },
+  {
+    "tick": 79,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R8",
+    "receiver": "D",
+    "task": "T005"
+  },
+  {
+    "tick": 80,
+    "type": "completed",
+    "order": "T009",
+    "robot": "R1",
+    "latency": 51
+  },
+  {
+    "tick": 80,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R8",
+    "task": "T022"
+  },
+  {
+    "tick": 80,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R7",
+    "receiver": "D",
+    "task": "T014"
+  },
+  {
+    "tick": 80,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 80,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 80,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 81,
+    "type": "completed",
+    "order": "T005",
+    "robot": "R8",
+    "latency": 67
+  },
+  {
+    "tick": 81,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T015"
+  },
+  {
+    "tick": 82,
+    "type": "assignment",
+    "order": "T014",
+    "robot": "R7"
+  },
+  {
+    "tick": 82,
+    "type": "station_probe_answered",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 82,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 82,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R8",
+    "receiver": "D",
+    "task": "T022"
+  },
+  {
+    "tick": 82,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 82,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 82,
+    "type": "pickup",
+    "robot": "R6",
+    "order": "T013"
+  },
+  {
+    "tick": 83,
+    "type": "assignment",
+    "order": "T015",
+    "robot": "R1"
+  },
+  {
+    "tick": 84,
+    "type": "assignment",
+    "order": "T022",
+    "robot": "R8"
+  },
+  {
+    "tick": 84,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 84,
+    "type": "station_probe_sent",
+    "robot": "R2",
+    "station": "C2"
+  },
+  {
+    "tick": 84,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 84,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 84,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 85,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R2",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 85,
+    "type": "pickup",
+    "robot": "R8",
+    "order": "T022"
+  },
+  {
+    "tick": 86,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R2",
+    "task": "T016"
+  },
+  {
+    "tick": 86,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 86,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R2",
+    "task": null
+  },
+  {
+    "tick": 86,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 86,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R3",
+    "receiver": "D",
+    "task": "T011"
+  },
+  {
+    "tick": 87,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R3",
+    "task": "T017"
+  },
+  {
+    "tick": 87,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R2"
+  },
+  {
+    "tick": 87,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R5",
+    "wait_ticks": 72,
+    "policy": "priority",
+    "battery_ratio": 0.5
+  },
+  {
+    "tick": 87,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 88,
+    "type": "completed",
+    "order": "T011",
+    "robot": "R3",
+    "latency": 52
+  },
+  {
+    "tick": 88,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T016"
+  },
+  {
+    "tick": 88,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 88,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 88,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 89,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R3",
+    "receiver": "D",
+    "task": "T017"
+  },
+  {
+    "tick": 89,
+    "type": "charging",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 90,
+    "type": "assignment",
+    "order": "T016",
+    "robot": "R2"
+  },
+  {
+    "tick": 90,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 90,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 90,
+    "type": "recovery_completed",
+    "robot": "R10"
+  },
+  {
+    "tick": 90,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 91,
+    "type": "assignment",
+    "order": "T017",
+    "robot": "R3"
+  },
+  {
+    "tick": 91,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R10",
+    "task": "T018"
+  },
+  {
+    "tick": 92,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 92,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 93,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T018"
+  },
+  {
+    "tick": 93,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R8",
+    "receiver": "D",
+    "task": "T022"
+  },
+  {
+    "tick": 94,
+    "type": "station_probe_answered",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 94,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 94,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 94,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 94,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 94,
+    "type": "pickup",
+    "robot": "R3",
+    "order": "T017"
+  },
+  {
+    "tick": 94,
+    "type": "pickup",
+    "robot": "R7",
+    "order": "T014"
+  },
+  {
+    "tick": 95,
+    "type": "assignment",
+    "order": "T018",
+    "robot": "R10"
+  },
+  {
+    "tick": 95,
+    "type": "completed",
+    "order": "T022",
+    "robot": "R8",
+    "latency": 19
+  },
+  {
+    "tick": 96,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 96,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C2"
+  },
+  {
+    "tick": 96,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 96,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 98,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R5",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 98,
+    "type": "station_probe_answered",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 98,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 98,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R5",
+    "task": null
+  },
+  {
+    "tick": 99,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R5",
+    "task": "T019"
+  },
+  {
+    "tick": 100,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 100,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 100,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 100,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 100,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R5"
+  },
+  {
+    "tick": 100,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R9",
+    "wait_ticks": 46,
+    "policy": "priority",
+    "battery_ratio": 0.19
+  },
+  {
+    "tick": 100,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 101,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R5",
+    "receiver": "D",
+    "task": "T019"
+  },
+  {
+    "tick": 101,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R4",
+    "receiver": "D",
+    "task": "T007"
+  },
+  {
+    "tick": 101,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R8",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 102,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 102,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 102,
+    "type": "charging",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 102,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 102,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 102,
+    "type": "pickup",
+    "robot": "R1",
+    "order": "T015"
+  },
+  {
+    "tick": 102,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R3",
+    "receiver": "D",
+    "task": "T017"
+  },
+  {
+    "tick": 103,
+    "type": "assignment",
+    "order": "T019",
+    "robot": "R5"
+  },
+  {
+    "tick": 103,
+    "type": "completed",
+    "order": "T007",
+    "robot": "R4",
+    "latency": 81
+  },
+  {
+    "tick": 103,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 103,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C1"
+  },
+  {
+    "tick": 103,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R8",
+    "battery": 2,
+    "queue_length": 1
+  },
+  {
+    "tick": 104,
+    "type": "completed",
+    "order": "T017",
+    "robot": "R3",
+    "latency": 46
+  },
+  {
+    "tick": 104,
+    "type": "station_probe_answered",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 104,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 104,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 105,
+    "type": "station_offline_messages",
+    "station": "C1",
+    "discarded": 1
+  },
+  {
+    "tick": 105,
+    "type": "pickup",
+    "robot": "R2",
+    "order": "T016"
+  },
+  {
+    "tick": 106,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 106,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 106,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 106,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 106,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 106,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R6",
+    "receiver": "D",
+    "task": "T013"
+  },
+  {
+    "tick": 107,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R6",
+    "task": "T020"
+  },
+  {
+    "tick": 108,
+    "type": "completed",
+    "order": "T013",
+    "robot": "R6",
+    "latency": 65
+  },
+  {
+    "tick": 108,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 108,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 108,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 108,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 109,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R6",
+    "receiver": "D",
+    "task": "T020"
+  },
+  {
+    "tick": 110,
+    "type": "station_probe_answered",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 110,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 110,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 111,
+    "type": "assignment",
+    "order": "T020",
+    "robot": "R6"
+  },
+  {
+    "tick": 111,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T016"
+  },
+  {
+    "tick": 111,
+    "type": "pickup",
+    "robot": "R6",
+    "order": "T020"
+  },
+  {
+    "tick": 112,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R2",
+    "task": "T021"
+  },
+  {
+    "tick": 112,
+    "type": "station_timeout_detected",
+    "robot": "R3",
+    "station": "C1",
+    "no_reply_ticks": 9,
+    "after_failure_ticks": 92
+  },
+  {
+    "tick": 112,
+    "type": "station_rerouted",
+    "robot": "R3",
+    "from_station": "C1",
+    "to_station": "C2"
+  },
+  {
+    "tick": 112,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 112,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 112,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 112,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 112,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 112,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 112,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 112,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T015"
+  },
+  {
+    "tick": 113,
+    "type": "completed",
+    "order": "T016",
+    "robot": "R2",
+    "latency": 59
+  },
+  {
+    "tick": 113,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R1",
+    "task": "T026"
+  },
+  {
+    "tick": 114,
+    "type": "completed",
+    "order": "T015",
+    "robot": "R1",
+    "latency": 64
+  },
+  {
+    "tick": 114,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T021"
+  },
+  {
+    "tick": 114,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 114,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 114,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 114,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 114,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 115,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T026"
+  },
+  {
+    "tick": 115,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 115,
+    "type": "pickup",
+    "robot": "R10",
+    "order": "T018"
+  },
+  {
+    "tick": 116,
+    "type": "assignment",
+    "order": "T021",
+    "robot": "R2"
+  },
+  {
+    "tick": 116,
+    "type": "station_probe_answered",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 116,
+    "type": "station_probe_answered",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 116,
+    "type": "station_probe_answered",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 116,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 116,
+    "type": "pickup",
+    "robot": "R2",
+    "order": "T021"
+  },
+  {
+    "tick": 117,
+    "type": "assignment",
+    "order": "T026",
+    "robot": "R1"
+  },
+  {
+    "tick": 117,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R3",
+    "battery": 12,
+    "queue_length": 2
+  },
+  {
+    "tick": 117,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R7",
+    "receiver": "D",
+    "task": "T014"
+  },
+  {
+    "tick": 118,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 118,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 118,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 118,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 118,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C1"
+  },
+  {
+    "tick": 118,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 118,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 118,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 118,
+    "type": "station_probe_sent",
+    "robot": "R9",
+    "station": "C2"
+  },
+  {
+    "tick": 118,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R9",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 118,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 119,
+    "type": "completed",
+    "order": "T014",
+    "robot": "R7",
+    "latency": 72
+  },
+  {
+    "tick": 119,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R9",
+    "task": "T023"
+  },
+  {
+    "tick": 119,
+    "type": "pickup",
+    "robot": "R1",
+    "order": "T026"
+  },
+  {
+    "tick": 120,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 120,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 120,
+    "type": "station_offline_messages",
+    "station": "C1",
+    "discarded": 1
+  },
+  {
+    "tick": 120,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 120,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 120,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R9",
+    "task": null
+  },
+  {
+    "tick": 120,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R9"
+  },
+  {
+    "tick": 120,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R4",
+    "battery": 4,
+    "queue_length": 3
+  },
+  {
+    "tick": 120,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R8",
+    "wait_ticks": 17,
+    "policy": "priority",
+    "battery_ratio": 0.02
+  },
+  {
+    "tick": 120,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 121,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R9",
+    "receiver": "D",
+    "task": "T023"
+  },
+  {
+    "tick": 121,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R7",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 122,
+    "type": "station_probe_answered",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 122,
+    "type": "station_probe_answered",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 122,
+    "type": "charging",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 122,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 122,
+    "type": "pickup",
+    "robot": "R5",
+    "order": "T019"
+  },
+  {
+    "tick": 123,
+    "type": "assignment",
+    "order": "T023",
+    "robot": "R9"
+  },
+  {
+    "tick": 123,
+    "type": "station_offline_messages",
+    "station": "C1",
+    "discarded": 1
+  },
+  {
+    "tick": 124,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 124,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 124,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 124,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 124,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 126,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 126,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 126,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 126,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 127,
+    "type": "station_timeout_detected",
+    "robot": "R7",
+    "station": "C1",
+    "no_reply_ticks": 9,
+    "after_failure_ticks": 107
+  },
+  {
+    "tick": 127,
+    "type": "known_offline_station_skipped",
+    "robot": "R7",
+    "skipped": [
+      "C1"
+    ],
+    "chosen": "C2"
+  },
+  {
+    "tick": 127,
+    "type": "station_rerouted",
+    "robot": "R7",
+    "from_station": "C1",
+    "to_station": "C2"
+  },
+  {
+    "tick": 127,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 127,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 128,
+    "type": "station_probe_answered",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 128,
+    "type": "station_probe_answered",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 128,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 129,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 129,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R6",
+    "receiver": "D",
+    "task": "T020"
+  },
+  {
+    "tick": 130,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 130,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 130,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 130,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 130,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 131,
+    "type": "completed",
+    "order": "T020",
+    "robot": "R6",
+    "latency": 63
+  },
+  {
+    "tick": 131,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 131,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T021"
+  },
+  {
+    "tick": 131,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T018"
+  },
+  {
+    "tick": 132,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R10",
+    "task": "T024"
+  },
+  {
+    "tick": 132,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 132,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 132,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 132,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 133,
+    "type": "completed",
+    "order": "T021",
+    "robot": "R2",
+    "latency": 61
+  },
+  {
+    "tick": 133,
+    "type": "completed",
+    "order": "T018",
+    "robot": "R10",
+    "latency": 72
+  },
+  {
+    "tick": 133,
+    "type": "send",
+    "kind": "TASK_AWARD",
+    "sender": "D",
+    "receiver": "R2",
+    "task": "T025"
+  },
+  {
+    "tick": 133,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 133,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 134,
+    "type": "station_probe_answered",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 134,
+    "type": "station_probe_answered",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 134,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T024"
+  },
+  {
+    "tick": 134,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 135,
+    "type": "send",
+    "kind": "TASK_ACK",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T025"
+  },
+  {
+    "tick": 135,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 135,
+    "type": "pickup",
+    "robot": "R9",
+    "order": "T023"
+  },
+  {
+    "tick": 136,
+    "type": "assignment",
+    "order": "T024",
+    "robot": "R10"
+  },
+  {
+    "tick": 136,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 136,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 136,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 136,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R8",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 136,
+    "type": "station_probe_sent",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 137,
+    "type": "assignment",
+    "order": "T025",
+    "robot": "R2"
+  },
+  {
+    "tick": 137,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 137,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R1",
+    "receiver": "D",
+    "task": "T026"
+  },
+  {
+    "tick": 138,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R1",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 138,
+    "type": "station_probe_sent",
+    "robot": "R1",
+    "station": "C1"
+  },
+  {
+    "tick": 138,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 138,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 138,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 138,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R8",
+    "task": null
+  },
+  {
+    "tick": 138,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R1",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 139,
+    "type": "completed",
+    "order": "T026",
+    "robot": "R1",
+    "latency": 49
+  },
+  {
+    "tick": 139,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 139,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 139,
+    "type": "pickup",
+    "robot": "R10",
+    "order": "T024"
+  },
+  {
+    "tick": 140,
+    "type": "station_probe_answered",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 140,
+    "type": "station_probe_answered",
+    "robot": "R8",
+    "station": "C2"
+  },
+  {
+    "tick": 140,
+    "type": "station_offline_messages",
+    "station": "C1",
+    "discarded": 2
+  },
+  {
+    "tick": 140,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 140,
+    "type": "send",
+    "kind": "CHARGE_REQUEST",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 141,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R8",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 141,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 142,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 142,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 142,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 142,
+    "type": "charge_queued",
+    "station": "C2",
+    "robot": "R7",
+    "battery": 20,
+    "queue_length": 3
+  },
+  {
+    "tick": 143,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 143,
+    "type": "charge_released",
+    "station": "C2",
+    "robot": "R8"
+  },
+  {
+    "tick": 143,
+    "type": "charge_granted",
+    "station": "C2",
+    "robot": "R4",
+    "wait_ticks": 23,
+    "policy": "priority",
+    "battery_ratio": 0.04
+  },
+  {
+    "tick": 143,
+    "type": "send",
+    "kind": "CHARGE_GRANT",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 144,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 144,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 144,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 145,
+    "type": "charging",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 145,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 145,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 146,
+    "type": "station_probe_answered",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 146,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 146,
+    "type": "pickup",
+    "robot": "R2",
+    "order": "T025"
+  },
+  {
+    "tick": 146,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R9",
+    "receiver": "D",
+    "task": "T023"
+  },
+  {
+    "tick": 147,
+    "type": "station_timeout_detected",
+    "robot": "R1",
+    "station": "C1",
+    "no_reply_ticks": 9,
+    "after_failure_ticks": 127
+  },
+  {
+    "tick": 147,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 148,
+    "type": "completed",
+    "order": "T023",
+    "robot": "R9",
+    "latency": 69
+  },
+  {
+    "tick": 148,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 148,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 148,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 149,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 150,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 150,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 150,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 151,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 151,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 151,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R5",
+    "receiver": "D",
+    "task": "T019"
+  },
+  {
+    "tick": 152,
+    "type": "station_probe_answered",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 152,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R5",
+    "receiver": "C1",
+    "task": null
+  },
+  {
+    "tick": 152,
+    "type": "station_probe_sent",
+    "robot": "R5",
+    "station": "C1"
+  },
+  {
+    "tick": 152,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 153,
+    "type": "completed",
+    "order": "T019",
+    "robot": "R5",
+    "latency": 88
+  },
+  {
+    "tick": 153,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 154,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 154,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 154,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 154,
+    "type": "station_offline_messages",
+    "station": "C1",
+    "discarded": 1
+  },
+  {
+    "tick": 155,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 156,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 156,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 156,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 157,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 157,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 158,
+    "type": "station_probe_answered",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 158,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  },
+  {
+    "tick": 159,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R7",
+    "task": null
+  },
+  {
+    "tick": 160,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R3",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 160,
+    "type": "station_probe_sent",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 160,
+    "type": "station_probe_answered",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 161,
+    "type": "station_timeout_detected",
+    "robot": "R5",
+    "station": "C1",
+    "no_reply_ticks": 9,
+    "after_failure_ticks": 141
+  },
+  {
+    "tick": 161,
+    "type": "station_probe_answered",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 161,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R2",
+    "receiver": "D",
+    "task": "T025"
+  },
+  {
+    "tick": 162,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 162,
+    "type": "station_probe_sent",
+    "robot": "R4",
+    "station": "C2"
+  },
+  {
+    "tick": 162,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R3",
+    "task": null
+  },
+  {
+    "tick": 162,
+    "type": "send",
+    "kind": "TASK_COMPLETE",
+    "sender": "R10",
+    "receiver": "D",
+    "task": "T024"
+  },
+  {
+    "tick": 163,
+    "type": "completed",
+    "order": "T025",
+    "robot": "R2",
+    "latency": 77
+  },
+  {
+    "tick": 163,
+    "type": "send",
+    "kind": "CHARGE_PING",
+    "sender": "R7",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 163,
+    "type": "station_probe_sent",
+    "robot": "R7",
+    "station": "C2"
+  },
+  {
+    "tick": 164,
+    "type": "completed",
+    "order": "T024",
+    "robot": "R10",
+    "latency": 81
+  },
+  {
+    "tick": 164,
+    "type": "station_probe_answered",
+    "robot": "R3",
+    "station": "C2"
+  },
+  {
+    "tick": 164,
+    "type": "send",
+    "kind": "CHARGE_RELEASE",
+    "sender": "R4",
+    "receiver": "C2",
+    "task": null
+  },
+  {
+    "tick": 164,
+    "type": "send",
+    "kind": "CHARGE_PONG",
+    "sender": "C2",
+    "receiver": "R4",
+    "task": null
+  }
+]
